@@ -174,3 +174,9 @@ body:not(.idle) #hud { opacity: 1; }
 .minis b { display: block; font-weight: 900; font-size: 120px; line-height: 1; letter-spacing: -.03em; }
 .minis span { display: block; font-size: 26px; margin-top: 16px; color: rgba(255,255,255,.78); line-height: 1.35; }
 .stat b span, .minis b span { display: inline; font-size: inherit; margin: 0; color: inherit; line-height: inherit; }
+
+#home { position: fixed; left: 18px; top: 16px; z-index: 11; opacity: 0; transition: opacity .3s;
+  font: 700 14px 'Mulish', sans-serif; color: #fff; text-decoration: none; padding: 9px 14px; border-radius: 6px;
+  background: rgba(20,20,20,.55); backdrop-filter: blur(8px); }
+#home:hover { background: rgba(20,20,20,.8); }
+body:not(.idle) #home { opacity: 1; }

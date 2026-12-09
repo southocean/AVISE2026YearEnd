@@ -51,6 +51,9 @@
   }
   function reset(s) { s.querySelectorAll('[data-w]').forEach(el => { el.style.width = '0'; }); }
 
+  // Back to the landing page: top-left, shown with the other controls when the mouse moves
+  document.body.insertAdjacentHTML('beforeend', '<a id="home" href="./">← Trang chủ</a>');
+
   const bar = $('bar'), count = $('count'), playBtn = $('play');
   function go(n) {
     n = (n + N) % N;
